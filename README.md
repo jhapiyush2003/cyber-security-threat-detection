@@ -15,3 +15,8 @@ Python, Pandas, NumPy, Scikit-learn, Matplotlib, Google Colab
 
 ## Project Goal
 To analyze network logs and identify potential cyber threats using hybrid detection techniques.
+
+
+## Project Output
+
+![Threat Analysis Graph](graph.png)
